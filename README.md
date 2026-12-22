@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://mohammed-tabibi.netlify.app/">
-    <img src="./assets/header.svg" alt="Mohammed Tabibi, élève ingénieur en génie informatique, développeur Full Stack" width="100%"/>
+    <img src="./assets/entete.svg" alt="Mohammed Tabibi, élève ingénieur en génie informatique, développeur Full Stack" width="100%"/>
   </a>
 </p>
 
